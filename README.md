@@ -1,2 +1,2 @@
-# QuantRP-Binder
-QuantRP Binder — lightweight Windows macro manager. Custom overlays, hotkeys, profiles and secure backups.
+# Quant-Binder
+Quant Binder — lightweight Windows macro manager. Custom overlays, hotkeys, profiles and secure backups.
