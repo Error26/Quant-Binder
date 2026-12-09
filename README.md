@@ -7,7 +7,6 @@
 [![Latest release](https://img.shields.io/github/v/release/Error26/Quant-Binder?style=flat-square&color=FFC21A&label=release)](https://github.com/Error26/Quant-Binder/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Error26/Quant-Binder/total?style=flat-square&color=1F2937)](https://github.com/Error26/Quant-Binder/releases)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows%2010%20%2F%2011-x64-0078D4?style=flat-square&logo=windows)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2EA043?style=flat-square)](LICENSE)
 
 **[English](#english) · [Українська](#українська)**
 
@@ -132,8 +131,6 @@ Quant Binder натискає клавіші й вводить текст у ч�
 - Профілі зберігаються локально в `%APPDATA%\QuantRP Binder`, журнали в `%LOCALAPPDATA%\QuantRP Binder`. Програма нічого нікуди не надсилає, крім перевірки оновлень на GitHub.
 - Quant Binder — зовнішня програма й не втручається в процес гри. Чи дозволені макроси, залежить від правил вашого сервера та його античиту; перевірте їх заздалегідь.
 - Знайшли помилку? Створіть [issue](https://github.com/Error26/Quant-Binder/issues) і додайте журнал (**Налаштування → Відкрити журнали помилок**).
-
-Збірка з коду: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ---
 
